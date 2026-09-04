@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Super Mario Bros. Remastered - Update 1.1 Release | JoeMama</title>
+<meta name="keywords" content="">
+<meta name="description" content="
+(Banner done by @VannyArts)
+Download SMB1R 1.1
+After 6 long months. Update 1.1.0 is finally here!
+This update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!
+For anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!">
+<meta name="author" content="Joe">
+<link rel="canonical" href="http://jhdev2006.github.io/posts/smb1r11/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.ed42a47c2de72c05bf93ef053b29fa2dd6f1838928545be0be357c9ab66f8ec6.css" integrity="sha256-7UKkfC3nLAW/k&#43;8FOyn6Ldbxg4koVFvgvjV8mrZvjsY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://jhdev2006.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://jhdev2006.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://jhdev2006.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://jhdev2006.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="http://jhdev2006.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://jhdev2006.github.io/posts/smb1r11/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript><meta property="og:url" content="http://jhdev2006.github.io/posts/smb1r11/">
+  <meta property="og:site_name" content="JoeMama">
+  <meta property="og:title" content="Super Mario Bros. Remastered - Update 1.1 Release">
+  <meta property="og:description" content=" (Banner done by @VannyArts)
+Download SMB1R 1.1 After 6 long months. Update 1.1.0 is finally here!
+This update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!
+For anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!">
+  <meta property="og:locale" content="en-us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-08-31T20:19:58+01:00">
+    <meta property="article:modified_time" content="2026-08-31T20:19:58+01:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Super Mario Bros. Remastered - Update 1.1 Release">
+<meta name="twitter:description" content="
+(Banner done by @VannyArts)
+Download SMB1R 1.1
+After 6 long months. Update 1.1.0 is finally here!
+This update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!
+For anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://jhdev2006.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "Super Mario Bros. Remastered - Update 1.1 Release",
+      "item": "http://jhdev2006.github.io/posts/smb1r11/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Super Mario Bros. Remastered - Update 1.1 Release",
+  "name": "Super Mario Bros. Remastered - Update 1.1 Release",
+  "description": " (Banner done by @VannyArts)\nDownload SMB1R 1.1 After 6 long months. Update 1.1.0 is finally here!\nThis update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!\nFor anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!\n",
+  "keywords": [
+    
+  ],
+  "articleBody": " (Banner done by @VannyArts)\nDownload SMB1R 1.1 After 6 long months. Update 1.1.0 is finally here!\nThis update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!\nFor anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!\nTheres a bit of everything for everyone here, so if you havent checked out the game in a while, now is THE perfect time to do so!\nHighlights “Muh Accuracies” Classic Player Physics To say that people weren’t happy when we didnt include the original player physics, would be an understatement. I still have to keep my windows barricaded everyday to stop people throwing bricks through em, because of it. (thats a joke, no ones actually done that, yet.)\nI chose to exclude classic player physics from the initial release of the game, for a multitude of reasons, which I wont go into detail here. However I KNEW that we had to include them as an option, for 1.1. I didn’t want to add them myself however, as I knew that they wouldn’t be good enough, to satisfy people. Luckily I had some help!\nThanks to both JDaster64 (He’s publicly documented the entirity of SMB1’s player physics code) and SkyanUltra, they worked together to port the original games player physics as closely as possible, without completely reworking everything! They feel pretty damn close to me, and I’m sure that it’ll be close enough for pretty much everyone else.\nAll the base game campaigns, are fully playable, from start to finish, and most casual custom levels, will be completely fine too. However, it’s likely that some of the extra-hard side content, like Golden Boo, Marathon Gold Medals and some kaizo custom levels, might be impossible with these physics, due to the slightly differing movement speeds, that are built with the “Remastered” physics in mind. So please be aware of that.\nMany people dropped SMB1R early, because of the differing player physics, so I hope that anyone that felt this way, will be encouraged to give the game another shot!\nClassic Enemy Behaviours SkyanUltra also went back and ported some of the more detailed enemy behaviours, to be enabled, under the games “Gameplay” settings menu. Classic enemy behaviours are included for:\nSpinies Hammer Bros Lakitus Bowser Level Editor Improvements The level editor was something that wasn’t perfect, at launch. So a LOT of time has been spent here, to try and make it faster, stabler and more usable.\nUndo / Redo You can now finally undo and redo actions, by using the standard shortcuts (CTRL+Z for undo) (CTRL+SHIFT+Z / CTRL+Y for redo). You can al so hold down each key, to have it blast through a bunch of undos at once! Toolbar A new toolbar has been added to the top left of the editor, which has a couple handy tools, and shortcuts on it! Multi-Area Selections By holding down Q, and dragging your mouse, you can now select a large area of objects, on a specific layer, to cut, copy or paste them, wherever you need! Theres no size limit, so try to be responsible! Blueprints As part of the new multi-area selections, you can now save a selection as a “blueprint” to use whenever you need! Simply press (CTRL+S) with an area selected, and you can save it as a blueprint! Autosaves Autosaving has been added into the editor, courtesey of DawnLR’s pull request! With a bunch of customizable settings for it, you can now work on levels, with peace of mind, that a crash wont lose you hours of progress!\nEditor Guide The level editor now comes with a fully written guide, to help explain and act as a quick reference, for if you forget how something works. It’ll pop up the first time you boot up the editor, and can be opened whenever you need it, from the tile menu. Performance Improvements Performance of the editor, has been SIGNIFICANTLY improved. Thanks to some investigative work, by the community, we were able to pinpoint some major performance hogs in the code, and MASSIVELY improve both memory usage, fix any crashes, and general framerate improvements, for the level editor, and custom levels, overall!\nCustom Level loading has also been MASSIVELY overhauled, meaning that loading and reloading into custom levels, is now super fast!\nNew Objects Theres a whole new schmorgasboard of new entities, items and objects for you to play around with!\nThese new objects include:\nBlocks Ice Blocks Frozen Bricks, Coins, Turn Blocks and Munchers Bubble Noteblocks Crates Snake Blocks Bump Blocks Items Superball Flower Hidden Coins 10, 30, 50 Coins Objects New Moving Platform Types Secondary Cameras Grinders (3x3 and 2x2 sizes) One-Way Panels Water Areas (Turn the whole level underwater!) Vines Pipe Cutscene Objects Goal Pipes Signs Start Castles (Purely Visual, no functionality) Enemies Wigglers Chain Chomps Angry Sun Spike Tops Homing Bills Bowser Jr. Fire Piranha Plants Static Piranha Plants Gizmos HOO BOY! This is one that i’m REALLY proud of. Gizmo’s are essentially a programmable logic system, inside of SMB1R’s level editor.\nLOTS of people have asked for various features / mechanics, that require a bit more setup than just placing out a couple objects. Gizmos are the solution to that! With Gizmos, you can program new interactions, events and even abilities to create a truly one of a kind experience, for your custom levels.\nPeople have done some INSANE stuff with gizmos already, stuff that I dont even know how its even possible! You can checkout a good majority of these levels, featured on Level Share Square.\nLocalization Overhaul (Community Localization Maintenance) With SMB1R becoming pretty popular, we needed to rethink our pipeline for localizations. Since they originally worked via a public Google Spreadsheet, it was difficult to import it properly, into Godot (our engine).\nBecause of this, we have reworked how localizations are handled, and how they are imported into the game. Localizations are now created and managed via JSON’s, much the same way as LOADS of over things in the game are stored, with each language having its own independant JSON file, which is imported into the game, at startup.\nBecause of this, it also allows for us to open up maintenance of existing localizations to the community! since all you gotta do is edit the relevant localization jsons, and submit a PR!\nThese JSONs can also be overwritten via resource packs aswell, allowing you to edit in game text, or potentially test out (or even replace an existing language, to add a brand new one!)\nWe hope that people will be open to helping out with localizing the game, as there is surprisingly LOTS of text in the game already (and there will be even more in future updates!!! ;) )\nCustom Level Improvements Infinite Time Custom Levels can now have an infinite time limit! Lots of custom levels were setting their time limits to ‘999’, and spamming clock items everywhere, so we figured we might aswell just make time limits infinite, if you have the levels time limit set to ‘999’.\nEnforce Screen Size Lots of levels are designed around the idea of being played at a specific screen size. However since SMB1R supports every single resolution, it makes some levels harder, or even unplayable, if the player is at a different resolution to whats intended. Because of this, custom levels now have a new “Enforce Screen Size” setting, which will force any player of your level, to automatically switch to your current resolution, to minimize any unintended issues, because of the differing screen size.\nMenu Improvements The custom level menu has also had a nice update! With some new features, allowing you to search for levels in the LSS Browser, alongside sorting between “Downloaded and Saved Levels” in the browser.\nLevel Packs Level Packs are a way for custom levels to be linearly, or openly with warp zones, enjoyed one after another, as a unique campaign. They can also automatically load in an installed resource pack, if needed! Theyre fairly simple to setup, and just require you to drag and drop in custom levels you made into a folder, and setting up it’s pack_info.json file. It’ll automatically be added to the games “Campaign Select” menu, where the rest of the campaigns reside. (Left Pack) (Center Pack) (Right Pack)\nif you want to get started, download the Level Pack Template which can also be found on our discord server!\nResource Pack Improvements All the additions here, will be documented on the official SMB1R Wiki, any that are missing, will be added soon! Please be patient!\nTheme Changer A lot of people wanted a way for resource packs to easily change existing levels themes, whether due to personal preferences, or accuracy, or whatever.\nWith 1.1, resource packs now have a brand new “themes.json”, which allows resource packs to redefine various attributes with levels, and their backgrounds, using the existing variation system\nInternally, themes are simply strings, and dont have a hardcoded set of themes that you HAVE to abide by. Because of this, you can TECHNICALLY add your own themes and times of day into the game, so long as its only for base game levels.\nAlongside this, the theme changer also allows you to specify the brand new “Level Metadata” system, which allows you to set new flags, to easily create new backgrounds and extra variations for specific levels, WITHOUT having to spam a bunch of variation keys, to get the specific level you want, for each JSON file!\nSprite Animation Loop Offsets One limitation of using Godot’s AnimatedSprite2D system, for the games sprites, is that looping animations, cannot specify which frame they loop from. However I was able to come up with a custom workaround for this! Animation’s defined via JSON, can now have an optional “loop_offset” key, which allows you to specify which frame of the animation, a loop should go to.\nSprite Blend Modes One interesting thing of Super Mario All-Stars, is that it uses a lot of special blend modes, for its sprites. Used especially in underwater levels, where the overlayed water, uses the “Additive” blend mode. All sprites are now able to use a specific blend mode, defined in their json file! All sprites by default, use the “Mix” blend mode. (Additive blend mode is used on the water overlay, to make the water look brighter.)\nMetadata Variations LOTS of people have previously asked for various HYPER SPECIFIC sprite files for certain sprites (Unique hammer sprites for bowser, etc), and I never wanted to add them, due to just bulking up the file count with a bunch of different versions of the SAME sprite. Luckily, this is where Metadata Variations come in!\nMetadata allows me to add in extra information onto a sprite internally, which can then be accessed via jsons, to be used as a variation. This way, we can specify LOAAAADS of new versions of the same sprites, without adding any extra code, or files!\nTheres only a handful of them currently, but I do plan to add in more, based on what the community would like, in future patches.\nSFX JSONs SFX’s can now have variation JSONs specified! Simply create the relevant json file for the sfx file (“Jump.wav” = “Jump.json”), and the game will automatically get the variations from the JSON file! These are completely optional, and no jsons are created automatically, you only need to create JSON files for the sfxs you want to have variations.\nPack Config Descriptions At launch, resource packs had a simple config file, which you could edit in game, from the resource pack menu, however I never considered adding descriptions to the options, to allow pack creators to further clarify, what each setting did. Luckily, they now can!\nResource Pack Debugging For a while, resource packs never really told you what was going wrong with them, IF there was anything. This mean’t that we had a LOT of confusion, and frustration from people, not understanding why something wasnt working with their resource packs.\nThanks to DawnLR, and their PR, resource packs can now spit out a whole slew of new warnings and errors, depending on what goes wrong. Warnings can be enabled optionally, inside of the pack_info.json file, and are enabled automatically, upon creation of a resource pack. Use \"enable_warnings\", to turn them on, if you want to enable them, on an pre-existing pack.\nWe hope that by READING THESE WARNINGS you can better understand how resource packs work, and can avoid common pitfalls and mistakes that others make, in the process.\nPlayer Improvements Custom characters, were unexpectadely one of the most popular modding features we added, for SMB1R. Because of this, SkyanUltra spent lots of time, reworking how the player works, to allow for FAR greater customizability, in terms of values for what the player can do. There are some seriously cool custom characters made, using these new systems, I recommend checking out the games GameBanana Page to see what the community has been able to cook up! (it’s seriously cool.)\n(Charma’s Mega-Man custom character)\nWiki Page\nCustom Projectile System One of the coolest parts is that powerups can now choose unique projectiles to be used, instead of having their default fireballs and superballs. You can spawn in ANY entity within the game, and use it as a projectile.\nCustomizable Physics Nearly EVERY single parameter to do with the player, can be fully changed in their CharacterInfo.json file, alongside also being able to enable various behaviour linking to classic and modern physics, incase you want to further “refine” the pre-exisiting physics.\nCustomizable Power States The player’s power states can also be completely customized! From adding or removing projectiles, to changing hitbox sizes. The player’s power states can be customized to better refine your characters quirks!\nController Deadzones Ok ngl im getting really sick of writing all this now. Basically my controller started drifting, so i decided to add a deadzone feature for controllers, that made it a bit better. Hopefully some others will appreciate this.\nAnd much, much, more. This obviously isnt EVERYTHING changed, theres HUNDREDS of other new things that I’ve probably forgotten to mention, so I recommend just checking the update out, and discovering all the new stuff, yourself!\nWhat’s Next? So. Whats the plan now?\nWell, as you’ve hopefully seen the release trailer, our current sights are focused on 1.2. Which aims to bring over ‘VS Super Mario Bros.’ to SMB1R. VS will have a brand new gameplay gimmick, similar in nature to All Night Nippon.\nProgress on the mode is at about 70%? The core gameplay loop has been locked down, and the staff and I are incredibly happy with how its shaping up.\nAs shown in the trailer, it will feature some brand new level themes, and the introduction of a new villain: Phanto!\nAs also shown in the trailer, 1.2 will have its first snapshot release pushed ALLLL the way back to Q1 2027. Unfortunately we VASTLY under-estimated how long 1.1 would be in snapshots for, and we’ve already entered Q4 of 2026, to me it made sense to give us PLENTY more time to get 1.2 as good as it can be.\n1.2 will also be featuring A LOT of rewrites for various systems, to support LOTS of new highly requested features, for both resource packs, and custom characters. This delay will allow me to make sure these rewrites get the attention they need, reducing the risk of it ruining the codebase.\nApologies if you were looking forward for 1.2 to be ready relatively soon, cheers for understanding.\nI won’t say MUCH about VS, but I WILL say, that resource pack makers, are in for a HELL of a time, and some of you will think I’ve totally lost it (I probably have). SMB1R has sort of become a playground for me to try various different ideas I have, for original game content, not found anywhere else, while also trying to “remaster” any other SMB1 related stuff we have missed so far. I hope that you will be excited to see what the team and I come up with next!\nWe’ve mentioned this before, but don’t worry if you’re not onboard with this direction for VS. As we’re also planning to feature the games original mode, into SMB1R as well! Including offline leaderboards!\nThe game won’t get updates forever however, I’ve only got a few more ideas for what other updates could be. I’d estimate around 2-3 more updates left from me. afterwards, who knows? Some of the team have expressed great interest in doing our own unique game after this, which I hope some of you may stick around for, if you like SMB1R, you’ll definitely like whatever we have in store next!\n(John will see you in 1.2…)\n",
+  "wordCount" : "2848",
+  "inLanguage": "en",
+  "datePublished": "2026-08-31T20:19:58+01:00",
+  "dateModified": "2026-08-31T20:19:58+01:00",
+  "author":{
+    "@type": "Person",
+    "name": "Joe"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://jhdev2006.github.io/posts/smb1r11/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "JoeMama",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://jhdev2006.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
+
+</script>
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://jhdev2006.github.io/" accesskey="h" title="JoeMama (Alt + H)">JoeMama</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="http://jhdev2006.github.io/">Home</a>&nbsp;»&nbsp;<a href="http://jhdev2006.github.io/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      Super Mario Bros. Remastered - Update 1.1 Release
+    </h1>
+    <div class="post-meta"><span title='2026-08-31 20:19:58 +0100 BST'>August 31, 2026</span>&nbsp;·&nbsp;Joe
+
+</div>
+  </header> <div class="toc">
+    <details >
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><ul><ul>
+                <li>
+                    <a href="#download-smb1r-11" aria-label="Download SMB1R 1.1">Download SMB1R 1.1</a></li></ul>
+                    
+                <li>
+                    <a href="#highlights" aria-label="Highlights">Highlights</a><ul>
+                        
+                <li>
+                    <a href="#muh-accuracies" aria-label="&ldquo;Muh Accuracies&rdquo;">&ldquo;Muh Accuracies&rdquo;</a><ul>
+                        
+                <li>
+                    <a href="#classic-player-physics" aria-label="Classic Player Physics">Classic Player Physics</a></li>
+                <li>
+                    <a href="#classic-enemy-behaviours" aria-label="Classic Enemy Behaviours">Classic Enemy Behaviours</a></li></ul>
+                </li>
+                <li>
+                    <a href="#level-editor-improvements" aria-label="Level Editor Improvements">Level Editor Improvements</a><ul>
+                        
+                <li>
+                    <a href="#undo--redo" aria-label="Undo / Redo">Undo / Redo</a></li>
+                <li>
+                    <a href="#toolbar" aria-label="Toolbar">Toolbar</a></li>
+                <li>
+                    <a href="#multi-area-selections" aria-label="Multi-Area Selections">Multi-Area Selections</a></li>
+                <li>
+                    <a href="#blueprints" aria-label="Blueprints">Blueprints</a></li>
+                <li>
+                    <a href="#autosaves" aria-label="Autosaves">Autosaves</a></li>
+                <li>
+                    <a href="#editor-guide" aria-label="Editor Guide">Editor Guide</a></li>
+                <li>
+                    <a href="#performance-improvements" aria-label="Performance Improvements">Performance Improvements</a></li>
+                <li>
+                    <a href="#new-objects" aria-label="New Objects">New Objects</a><ul>
+                        
+                <li>
+                    <a href="#blocks" aria-label="Blocks">Blocks</a></li>
+                <li>
+                    <a href="#items" aria-label="Items">Items</a></li>
+                <li>
+                    <a href="#objects" aria-label="Objects">Objects</a></li>
+                <li>
+                    <a href="#enemies" aria-label="Enemies">Enemies</a></li></ul>
+                </li></ul>
+                </li>
+                <li>
+                    <a href="#gizmos" aria-label="Gizmos">Gizmos</a></li>
+                <li>
+                    <a href="#localization-overhaul-community-localization-maintenance" aria-label="Localization Overhaul (Community Localization Maintenance)">Localization Overhaul (Community Localization Maintenance)</a></li>
+                <li>
+                    <a href="#custom-level-improvements" aria-label="Custom Level Improvements">Custom Level Improvements</a><ul>
+                        
+                <li>
+                    <a href="#infinite-time" aria-label="Infinite Time">Infinite Time</a></li>
+                <li>
+                    <a href="#enforce-screen-size" aria-label="Enforce Screen Size">Enforce Screen Size</a></li>
+                <li>
+                    <a href="#menu-improvements" aria-label="Menu Improvements">Menu Improvements</a></li></ul>
+                </li>
+                <li>
+                    <a href="#level-packs" aria-label="Level Packs">Level Packs</a></li>
+                <li>
+                    <a href="#resource-pack-improvements" aria-label="Resource Pack Improvements">Resource Pack Improvements</a><ul>
+                        
+                <li>
+                    <a href="#theme-changer" aria-label="Theme Changer">Theme Changer</a></li>
+                <li>
+                    <a href="#sprite-animation-loop-offsets" aria-label="Sprite Animation Loop Offsets">Sprite Animation Loop Offsets</a></li>
+                <li>
+                    <a href="#sprite-blend-modes" aria-label="Sprite Blend Modes">Sprite Blend Modes</a></li>
+                <li>
+                    <a href="#metadata-variations" aria-label="Metadata Variations">Metadata Variations</a></li>
+                <li>
+                    <a href="#sfx-jsons" aria-label="SFX JSONs">SFX JSONs</a></li>
+                <li>
+                    <a href="#pack-config-descriptions" aria-label="Pack Config Descriptions">Pack Config Descriptions</a></li>
+                <li>
+                    <a href="#resource-pack-debugging" aria-label="Resource Pack Debugging">Resource Pack Debugging</a></li></ul>
+                </li>
+                <li>
+                    <a href="#player-improvements" aria-label="Player Improvements">Player Improvements</a><ul>
+                        
+                <li>
+                    <a href="#custom-projectile-system" aria-label="Custom Projectile System">Custom Projectile System</a></li>
+                <li>
+                    <a href="#customizable-physics" aria-label="Customizable Physics">Customizable Physics</a></li>
+                <li>
+                    <a href="#customizable-power-states" aria-label="Customizable Power States">Customizable Power States</a></li></ul>
+                </li>
+                <li>
+                    <a href="#controller-deadzones" aria-label="Controller Deadzones">Controller Deadzones</a></li>
+                <li>
+                    <a href="#and-much-much-more" aria-label="And much, much, more.">And much, much, more.</a></li></ul>
+                </li>
+                <li>
+                    <a href="#whats-next" aria-label="What&rsquo;s Next?">What&rsquo;s Next?</a>
+                </li>
+            </ul>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p><img alt="Update 1.1 Banner" loading="lazy" src="/assets/images/1.1_logoless.png">
+<em>(Banner done by <a href="https://www.deviantart.com/xvannyarts">@VannyArts</a>)</em></p>
+<h2 id="download-smb1r-11"><a href="https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases">Download SMB1R 1.1</a><a hidden class="anchor" aria-hidden="true" href="#download-smb1r-11">#</a></h2>
+<p>After 6 long months. Update 1.1.0 is <em>finally</em> here!</p>
+<p>This update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!</p>
+<p>For anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!</p>
+<p>Theres a bit of everything for everyone here, so if you havent checked out the game in a while, now is THE perfect time to do so!</p>
+<h1 id="highlights">Highlights<a hidden class="anchor" aria-hidden="true" href="#highlights">#</a></h1>
+<h2 id="muh-accuracies">&ldquo;Muh Accuracies&rdquo;<a hidden class="anchor" aria-hidden="true" href="#muh-accuracies">#</a></h2>
+<h3 id="classic-player-physics">Classic Player Physics<a hidden class="anchor" aria-hidden="true" href="#classic-player-physics">#</a></h3>
+<p>To say that people weren&rsquo;t happy when we didnt include the original player physics, would be an understatement. I still have to keep my windows barricaded everyday to stop people throwing bricks through em, because of it. (thats a joke, no ones actually done that, yet.)</p>
+<p>I chose to exclude classic player physics from the initial release of the game, for a multitude of reasons, which I wont go into detail here. However I KNEW that we had to include them as an option, for 1.1. I didn&rsquo;t want to add them <em>myself</em> however, as I knew that they wouldn&rsquo;t be good enough, to satisfy people. Luckily I had some help!</p>
+<p>Thanks to both JDaster64 (He&rsquo;s publicly documented the entirity of SMB1&rsquo;s player physics code) and SkyanUltra, they worked together to port the original games player physics as closely as possible, without completely reworking everything! They feel pretty damn close to me, and I&rsquo;m sure that it&rsquo;ll be close enough for pretty much everyone else.</p>
+<p><img alt="Classic Physics Gameplay" loading="lazy" src="/assets/gifs/classicphysics.gif"></p>
+<p>All the base game campaigns, are fully playable, from start to finish, and most casual custom levels, will be completely fine too. However, it&rsquo;s likely that some of the extra-hard side content, like Golden Boo, Marathon Gold Medals and some kaizo custom levels, might be impossible with these physics, due to the slightly differing movement speeds, that are built with the &ldquo;Remastered&rdquo; physics in mind. So please be aware of that.</p>
+<p><img alt="Classic Physics Warning" loading="lazy" src="/assets/images/PhysicsWarnings.png"></p>
+<p><em>Many</em> people dropped SMB1R early, <em>because</em> of the differing player physics, so I hope that anyone that felt this way, will be encouraged to give the game another shot!</p>
+<h3 id="classic-enemy-behaviours">Classic Enemy Behaviours<a hidden class="anchor" aria-hidden="true" href="#classic-enemy-behaviours">#</a></h3>
+<p>SkyanUltra also went back and ported some of the more detailed enemy behaviours, to be enabled, under the games &ldquo;Gameplay&rdquo; settings menu. Classic enemy behaviours are included for:</p>
+<ul>
+<li>Spinies</li>
+<li>Hammer Bros</li>
+<li>Lakitus</li>
+<li>Bowser</li>
+</ul>
+<h2 id="level-editor-improvements">Level Editor Improvements<a hidden class="anchor" aria-hidden="true" href="#level-editor-improvements">#</a></h2>
+<p>The level editor was something that wasn&rsquo;t perfect, at launch. So a LOT of time has been spent here, to try and make it faster, stabler and more usable.</p>
+<h3 id="undo--redo">Undo / Redo<a hidden class="anchor" aria-hidden="true" href="#undo--redo">#</a></h3>
+<p>You can now finally undo and redo actions, by using the standard shortcuts (CTRL+Z for undo) (CTRL+SHIFT+Z / CTRL+Y for redo). You can al
+so hold down each key, to have it blast through a bunch of undos at once!
+<img alt="Undo Redo" loading="lazy" src="/assets/gifs/undo.gif"></p>
+<h3 id="toolbar">Toolbar<a hidden class="anchor" aria-hidden="true" href="#toolbar">#</a></h3>
+<p>A new toolbar has been added to the top left of the editor, which has a couple handy tools, and shortcuts on it!
+<img alt="Editor Toolbar" loading="lazy" src="/assets/gifs/toolbar.gif"></p>
+<h3 id="multi-area-selections">Multi-Area Selections<a hidden class="anchor" aria-hidden="true" href="#multi-area-selections">#</a></h3>
+<p>By holding down Q, and dragging your mouse, you can now select a large area of objects, on a specific layer, to cut, copy or paste them, wherever you need! Theres no size limit, so try to be responsible!
+<img alt="Area Selection" loading="lazy" src="/assets/gifs/areaselect.gif"></p>
+<h3 id="blueprints">Blueprints<a hidden class="anchor" aria-hidden="true" href="#blueprints">#</a></h3>
+<p>As part of the new multi-area selections, you can now save a selection as a &ldquo;blueprint&rdquo; to use whenever you need! Simply press (CTRL+S) with an area selected, and you can save it as a blueprint!
+<img alt="Blueprints" loading="lazy" src="/assets/gifs/blueprints.gif"></p>
+<h3 id="autosaves">Autosaves<a hidden class="anchor" aria-hidden="true" href="#autosaves">#</a></h3>
+<p>Autosaving has been added into the editor, courtesey of DawnLR&rsquo;s pull request! With a bunch of customizable settings for it, you can now work on levels, with peace of mind, that a crash wont lose you hours of progress!</p>
+<h3 id="editor-guide">Editor Guide<a hidden class="anchor" aria-hidden="true" href="#editor-guide">#</a></h3>
+<p>The level editor now comes with a fully written guide, to help explain and act as a quick reference, for if you forget how something works. It&rsquo;ll pop up the first time you boot up the editor, and can be opened whenever you need it, from the tile menu.
+<img alt="Editor Guide" loading="lazy" src="/assets/images/EditorGuide.png"></p>
+<h3 id="performance-improvements">Performance Improvements<a hidden class="anchor" aria-hidden="true" href="#performance-improvements">#</a></h3>
+<p>Performance of the editor, has been SIGNIFICANTLY improved. Thanks to some investigative work, by the community, we were able to pinpoint some major performance hogs in the code, and MASSIVELY improve both memory usage, fix any crashes, and general framerate improvements, for the level editor, and custom levels, overall!</p>
+<p>Custom Level loading has also been MASSIVELY overhauled, meaning that loading and reloading into custom levels, is now super fast!</p>
+<h3 id="new-objects">New Objects<a hidden class="anchor" aria-hidden="true" href="#new-objects">#</a></h3>
+<p>Theres a whole new schmorgasboard of new entities, items and objects for you to play around with!</p>
+<p>These new objects include:</p>
+<h4 id="blocks">Blocks<a hidden class="anchor" aria-hidden="true" href="#blocks">#</a></h4>
+<ul>
+<li>Ice Blocks</li>
+<li>Frozen Bricks, Coins, Turn Blocks and Munchers</li>
+<li>Bubble Noteblocks
+<img alt="Bubble Note Blocks" loading="lazy" src="/assets/gifs/bubbleblock.gif"></li>
+<li>Crates
+<img alt="Crates" loading="lazy" src="/assets/gifs/crate.gif"></li>
+<li>Snake Blocks</li>
+<li>Bump Blocks
+<img alt="Bump Blocks" loading="lazy" src="/assets/gifs/bumpblock.gif"></li>
+</ul>
+<h4 id="items">Items<a hidden class="anchor" aria-hidden="true" href="#items">#</a></h4>
+<ul>
+<li>Superball Flower</li>
+<li>Hidden Coins
+<img alt="Hidden Coins" loading="lazy" src="/assets/gifs/hiddencoin.gif"></li>
+<li>10, 30, 50 Coins</li>
+</ul>
+<h4 id="objects">Objects<a hidden class="anchor" aria-hidden="true" href="#objects">#</a></h4>
+<ul>
+<li>New Moving Platform Types</li>
+<li>Secondary Cameras</li>
+<li>Grinders (3x3 and 2x2 sizes)
+<img alt="Grinders" loading="lazy" src="/assets/images/Grinders.png"></li>
+<li>One-Way Panels
+<img alt="One-way Panels" loading="lazy" src="/assets/images/OneWays.png"></li>
+<li>Water Areas (Turn the whole level underwater!)</li>
+<li>Vines</li>
+<li>Pipe Cutscene Objects
+<img alt="Hidden Coins" loading="lazy" src="/assets/gifs/pipecutscene.gif"></li>
+<li>Goal Pipes</li>
+<li>Signs
+<img alt="Signs" loading="lazy" src="/assets/images/Signs.png"></li>
+<li>Start Castles (Purely Visual, no functionality)</li>
+</ul>
+<h4 id="enemies">Enemies<a hidden class="anchor" aria-hidden="true" href="#enemies">#</a></h4>
+<ul>
+<li>Wigglers</li>
+<li>Chain Chomps</li>
+<li>Angry Sun</li>
+<li>Spike Tops</li>
+<li>Homing Bills</li>
+<li>Bowser Jr.</li>
+<li>Fire Piranha Plants</li>
+<li>Static Piranha Plants
+<img alt="Piranha Plants" loading="lazy" src="/assets/gifs/plants.gif"></li>
+</ul>
+<h2 id="gizmos">Gizmos<a hidden class="anchor" aria-hidden="true" href="#gizmos">#</a></h2>
+<p>HOO BOY! This is one that i&rsquo;m REALLY proud of. Gizmo&rsquo;s are essentially a programmable logic system, inside of SMB1R&rsquo;s level editor.</p>
+<p><img alt="Gizmos 1" loading="lazy" src="/assets/gifs/gizmo1.gif">
+<img alt="Gizmos 2" loading="lazy" src="/assets/gifs/gizmos2.gif">
+<img alt="Gizmos 3" loading="lazy" src="/assets/gifs/gizmos3.gif"></p>
+<p>LOTS of people have asked for various features / mechanics, that require a bit more setup than just placing out a couple objects. Gizmos are the solution to that! With Gizmos, you can program new interactions, events and even abilities to create a truly one of a kind experience, for your custom levels.</p>
+<p>People have done some INSANE stuff with gizmos already, stuff that I dont even know how its even possible! You can checkout a good majority of these levels, featured on <a href="https://levelsharesquare.com/SMBR/levels?page=1&amp;featured=1">Level Share Square</a>.</p>
+<h2 id="localization-overhaul-community-localization-maintenance">Localization Overhaul (Community Localization Maintenance)<a hidden class="anchor" aria-hidden="true" href="#localization-overhaul-community-localization-maintenance">#</a></h2>
+<p>With SMB1R becoming pretty popular, we needed to rethink our pipeline for localizations. Since they originally worked via a public Google Spreadsheet, it was difficult to import it properly, into Godot (our engine).</p>
+<p>Because of this, we have reworked how localizations are handled, and how they are imported into the game. Localizations are now created and managed via JSON&rsquo;s, much the same way as LOADS of over things in the game are stored, with each language having its own independant JSON file, which is imported into the game, at startup.</p>
+<p>Because of this, it also allows for us to open up maintenance of existing localizations to the community! since all you gotta do is edit the relevant localization jsons, and submit a PR!</p>
+<p>These JSONs can also be overwritten via resource packs aswell, allowing you to edit in game text, or potentially test out (or even replace an existing language, to add a brand new one!)</p>
+<p>We hope that people will be open to helping out with localizing the game, as there is surprisingly LOTS of text in the game already (and there will be even more in future updates!!! ;) )</p>
+<h2 id="custom-level-improvements">Custom Level Improvements<a hidden class="anchor" aria-hidden="true" href="#custom-level-improvements">#</a></h2>
+<h3 id="infinite-time">Infinite Time<a hidden class="anchor" aria-hidden="true" href="#infinite-time">#</a></h3>
+<p>Custom Levels can now have an infinite time limit! Lots of custom levels were setting their time limits to &lsquo;999&rsquo;, and spamming clock items everywhere, so we figured we might aswell just make time limits infinite, if you have the levels time limit set to &lsquo;999&rsquo;.</p>
+<h3 id="enforce-screen-size">Enforce Screen Size<a hidden class="anchor" aria-hidden="true" href="#enforce-screen-size">#</a></h3>
+<p>Lots of levels are designed around the idea of being played at a specific screen size. However since SMB1R supports every single resolution, it makes some levels harder, or even unplayable, if the player is at a different resolution to whats intended. Because of this, custom levels now have a new &ldquo;Enforce Screen Size&rdquo; setting, which will force any player of your level, to automatically switch to your current resolution, to minimize any unintended issues, because of the differing screen size.</p>
+<h3 id="menu-improvements">Menu Improvements<a hidden class="anchor" aria-hidden="true" href="#menu-improvements">#</a></h3>
+<p>The custom level menu has also had a nice update! With some new features, allowing you to search for levels in the LSS Browser, alongside sorting between &ldquo;Downloaded and Saved Levels&rdquo; in the browser.</p>
+<h2 id="level-packs">Level Packs<a hidden class="anchor" aria-hidden="true" href="#level-packs">#</a></h2>
+<p>Level Packs are a way for custom levels to be linearly, or openly with warp zones, enjoyed one after another, as a unique campaign. They can also automatically load in an installed resource pack, if needed! Theyre fairly simple to setup, and just require you to drag and drop in custom levels you made into a folder, and setting up it&rsquo;s <code>pack_info.json</code> file. It&rsquo;ll automatically be added to the games &ldquo;Campaign Select&rdquo; menu, where the rest of the campaigns reside.
+<img alt="Level Packs" loading="lazy" src="/assets/images/LevelPacks.png"></p>
+<p><a href="https://gamebanana.com/mods/678585"><em>(Left Pack)</em></a>
+<a href="https://gamebanana.com/mods/674456"><em>(Center Pack)</em></a>
+<a href="https://discord.com/channels/1331330157667160064/1543073015112147015"><em>(Right Pack)</em></a></p>
+<p>if you want to get started, download the <a href="https://cdn.discordapp.com/attachments/1416496439978365039/1472621336240328886/LevelPackTemplate.zip?ex=6a94517e&amp;is=6a92fffe&amp;hm=57940e66ca82002c496eaa5007b244460098f75dd59bca1d0aa0ba6cde16dce9&amp;">Level Pack Template</a> which can also be found on our discord server!</p>
+<h2 id="resource-pack-improvements">Resource Pack Improvements<a hidden class="anchor" aria-hidden="true" href="#resource-pack-improvements">#</a></h2>
+<p>All the additions here, will be documented on the official <a href="https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki">SMB1R Wiki</a>, any that are missing, will be added soon! Please be patient!</p>
+<h3 id="theme-changer">Theme Changer<a hidden class="anchor" aria-hidden="true" href="#theme-changer">#</a></h3>
+<p>A lot of people wanted a way for resource packs to easily change existing levels themes, whether due to personal preferences, or accuracy, or whatever.</p>
+<p>With 1.1, resource packs now have a brand new &ldquo;themes.json&rdquo;, which allows resource packs to redefine various attributes with levels, and their backgrounds, using the existing <a href="https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys">variation system</a></p>
+<p>Internally, themes are simply strings, and dont have a hardcoded set of themes that you HAVE to abide by. Because of this, you can TECHNICALLY add your own themes and times of day into the game, so long as its only for base game levels.</p>
+<p>Alongside this, the theme changer also allows you to specify the brand new &ldquo;Level Metadata&rdquo; system, which allows you to set new flags, to easily create new backgrounds and extra variations for specific levels, WITHOUT having to spam a bunch of variation keys, to get the specific level you want, for each JSON file!</p>
+<h3 id="sprite-animation-loop-offsets">Sprite Animation Loop Offsets<a hidden class="anchor" aria-hidden="true" href="#sprite-animation-loop-offsets">#</a></h3>
+<p>One limitation of using Godot&rsquo;s AnimatedSprite2D system, for the games sprites, is that looping animations, cannot specify which frame they loop from. However I was able to come up with a custom workaround for this! Animation&rsquo;s defined via JSON, can now have an optional &ldquo;loop_offset&rdquo; key, which allows you to specify which frame of the animation, a loop should go to.</p>
+<h3 id="sprite-blend-modes">Sprite Blend Modes<a hidden class="anchor" aria-hidden="true" href="#sprite-blend-modes">#</a></h3>
+<p>One interesting thing of Super Mario All-Stars, is that it uses a lot of special blend modes, for its sprites. Used especially in underwater levels, where the overlayed water, uses the &ldquo;Additive&rdquo; blend mode. All sprites are now able to use a specific blend mode, defined in their json file! All sprites by default, use the &ldquo;Mix&rdquo; blend mode.
+<img alt="Blend Modes" loading="lazy" src="/assets/images/BlendModes.png">
+<em>(Additive blend mode is used on the water overlay, to make the water look brighter.)</em></p>
+<h3 id="metadata-variations">Metadata Variations<a hidden class="anchor" aria-hidden="true" href="#metadata-variations">#</a></h3>
+<p>LOTS of people have previously asked for various HYPER SPECIFIC sprite files for certain sprites (Unique hammer sprites for bowser, etc), and I never wanted to add them, due to just bulking up the file count with a bunch of different versions of the SAME sprite. Luckily, this is where Metadata Variations come in!</p>
+<p>Metadata allows me to add in extra information onto a sprite internally, which can then be accessed via jsons, to be used as a variation. This way, we can specify LOAAAADS of new versions of the same sprites, without adding any extra code, or files!</p>
+<p>Theres only a handful of them currently, but I do plan to add in more, based on what the community would like, in future patches.</p>
+<h3 id="sfx-jsons">SFX JSONs<a hidden class="anchor" aria-hidden="true" href="#sfx-jsons">#</a></h3>
+<p>SFX&rsquo;s can now have variation JSONs specified! Simply create the relevant json file for the sfx file (&ldquo;Jump.wav&rdquo; = &ldquo;Jump.json&rdquo;), and the game will automatically get the variations from the JSON file! These are completely optional, and no jsons are created automatically, you only need to create JSON files for the sfxs you <em>want</em> to have variations.</p>
+<h3 id="pack-config-descriptions">Pack Config Descriptions<a hidden class="anchor" aria-hidden="true" href="#pack-config-descriptions">#</a></h3>
+<p>At launch, resource packs had a simple config file, which you could edit in game, from the resource pack menu, however I never considered adding descriptions to the options, to allow pack creators to further clarify, what each setting did. Luckily, they now can!</p>
+<h3 id="resource-pack-debugging">Resource Pack Debugging<a hidden class="anchor" aria-hidden="true" href="#resource-pack-debugging">#</a></h3>
+<p>For a while, resource packs never really told you what was going wrong with them, IF there was anything. This mean&rsquo;t that we had a LOT of confusion, and frustration from people, not understanding why something wasnt working with their resource packs.</p>
+<p>Thanks to DawnLR, and their PR, resource packs can now spit out a whole slew of new warnings and errors, depending on what goes wrong. Warnings can be enabled optionally, inside of the <code>pack_info.json</code> file, and are enabled automatically, upon creation of a resource pack. Use <code>&quot;enable_warnings&quot;</code>, to turn them on, if you want to enable them, on an pre-existing pack.</p>
+<p>We hope that by <em><strong>READING THESE WARNINGS</strong></em> you can better understand how resource packs work, and can avoid common pitfalls and mistakes that others make, in the process.</p>
+<h2 id="player-improvements">Player Improvements<a hidden class="anchor" aria-hidden="true" href="#player-improvements">#</a></h2>
+<p>Custom characters, were unexpectadely one of the most popular modding features we added, for SMB1R. Because of this, SkyanUltra spent lots of time, reworking how the player works, to allow for FAR greater customizability, in terms of values for what the player can do. There are some seriously cool custom characters made, using these new systems, I recommend checking out the games <a href="https://gamebanana.com/games/22798">GameBanana Page</a> to see what the community has been able to cook up! (it&rsquo;s seriously cool.)</p>
+<p><img alt="Mega Man" loading="lazy" src="/assets/gifs/megaman.gif">
+<a href="https://gamebanana.com/mods/683681"><em>(Charma&rsquo;s Mega-Man custom character)</em></a></p>
+<p><a href="https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Player-Parameters">Wiki Page</a></p>
+<h3 id="custom-projectile-system">Custom Projectile System<a hidden class="anchor" aria-hidden="true" href="#custom-projectile-system">#</a></h3>
+<p>One of the coolest parts is that powerups can now choose unique projectiles to be used, instead of having their default fireballs and superballs. You can spawn in ANY entity within the game, and use it as a projectile.</p>
+<h3 id="customizable-physics">Customizable Physics<a hidden class="anchor" aria-hidden="true" href="#customizable-physics">#</a></h3>
+<p>Nearly EVERY single parameter to do with the player, can be fully changed in their <code>CharacterInfo.json</code> file, alongside also being able to enable various behaviour linking to classic and modern physics, incase you want to further &ldquo;refine&rdquo; the pre-exisiting physics.</p>
+<h3 id="customizable-power-states">Customizable Power States<a hidden class="anchor" aria-hidden="true" href="#customizable-power-states">#</a></h3>
+<p>The player&rsquo;s power states can also be completely customized! From adding or removing projectiles, to changing hitbox sizes. The player&rsquo;s power states can be customized to better refine your characters quirks!</p>
+<h2 id="controller-deadzones">Controller Deadzones<a hidden class="anchor" aria-hidden="true" href="#controller-deadzones">#</a></h2>
+<p>Ok ngl im getting really sick of writing all this now. Basically my controller started drifting, so i decided to add a deadzone feature for controllers, that made it a bit better. Hopefully some others will appreciate this.</p>
+<h2 id="and-much-much-more">And much, much, more.<a hidden class="anchor" aria-hidden="true" href="#and-much-much-more">#</a></h2>
+<p>This obviously isnt EVERYTHING changed, theres HUNDREDS of other new things that I&rsquo;ve probably forgotten to mention, so I recommend just checking the update out, and discovering all the new stuff, yourself!</p>
+<h1 id="whats-next">What&rsquo;s Next?<a hidden class="anchor" aria-hidden="true" href="#whats-next">#</a></h1>
+<p>So. Whats the plan now?</p>
+<p>Well, as you&rsquo;ve hopefully seen the release trailer, our current sights are focused on 1.2. Which aims to bring over &lsquo;VS Super Mario Bros.&rsquo; to SMB1R. VS will have a brand new gameplay gimmick, similar in nature to All Night Nippon.</p>
+<p>Progress on the mode is at about 70%? The core gameplay loop has been locked down, and the staff and I are incredibly happy with how its shaping up.</p>
+<p>As shown in the trailer, it will feature some brand new level themes, and the introduction of a new villain: Phanto!</p>
+<p>As also shown in the trailer, 1.2 will have its first snapshot release pushed ALLLL the way back to Q1 2027. Unfortunately we VASTLY under-estimated how long 1.1 would be in snapshots for, and we&rsquo;ve already entered Q4 of 2026, to me it made sense to give us PLENTY more time to get 1.2 as good as it can be.</p>
+<p>1.2 will also be featuring A LOT of rewrites for various systems, to support LOTS of new <em>highly</em> requested features, for both resource packs, and custom characters. This delay will allow me to make sure these rewrites get the attention they need, reducing the risk of it ruining the codebase.</p>
+<p>Apologies if you were looking forward for 1.2 to be ready relatively soon, cheers for understanding.</p>
+<p>I won&rsquo;t say MUCH about VS, but I WILL say, that resource pack makers, are in for a HELL of a time, and some of you will think I&rsquo;ve totally lost it (I probably have). SMB1R has sort of become a playground for me to try various different ideas I have, for original game content, not found anywhere else, while also trying to &ldquo;remaster&rdquo; any other SMB1 related stuff we have missed so far. I hope that you will be excited to see what the team and I come up with next!</p>
+<p>We&rsquo;ve mentioned this before, but don&rsquo;t worry if you&rsquo;re not onboard with this direction for VS. As we&rsquo;re also planning to feature the games original mode, into SMB1R as well! Including offline leaderboards!</p>
+<p>The game won&rsquo;t get updates forever however, I&rsquo;ve only got a <em>few</em> more ideas for what other updates could be. I&rsquo;d estimate around 2-3 more updates left from me. afterwards, who knows? Some of the team have expressed great interest in doing our own unique game after this, which I hope some of you may stick around for, if you like SMB1R, you&rsquo;ll definitely like whatever we have in store next!</p>
+<p><img alt="Thank you, John" loading="lazy" src="/assets/gifs/john_wave.gif">
+<em>(John will see you in 1.2&hellip;)</em></p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://jhdev2006.github.io/">JoeMama</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

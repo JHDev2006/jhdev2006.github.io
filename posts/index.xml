@@ -6,8 +6,20 @@
     <description>Recent content in Posts on JoeMama</description>
     <generator>Hugo -- 0.160.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 15 Jul 2026 14:41:46 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 31 Aug 2026 20:19:58 +0100</lastBuildDate>
     <atom:link href="http://jhdev2006.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Super Mario Bros. Remastered - Update 1.1 Release</title>
+      <link>http://jhdev2006.github.io/posts/smb1r11/</link>
+      <pubDate>Mon, 31 Aug 2026 20:19:58 +0100</pubDate>
+      <guid>http://jhdev2006.github.io/posts/smb1r11/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Update 1.1 Banner&#34; loading=&#34;lazy&#34; src=&#34;http://jhdev2006.github.io/assets/images/1.1_logoless.png&#34;&gt;
+&lt;em&gt;(Banner done by &lt;a href=&#34;https://www.deviantart.com/xvannyarts&#34;&gt;@VannyArts&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;download-smb1r-11&#34;&gt;&lt;a href=&#34;https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases&#34;&gt;Download SMB1R 1.1&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;After 6 long months. Update 1.1.0 is &lt;em&gt;finally&lt;/em&gt; here!&lt;/p&gt;
+&lt;p&gt;This update is jam-packed with tons of new features, fixes and improvements, to make SMB1R better than ever!&lt;/p&gt;
+&lt;p&gt;For anyone confused, 1.1 WAS already available, under bleeding-edge development builds, which contained LOTS of bugs, which we worked hard to squash over the coming months, alongside add extra features, following community feedback. This is the stable build, which contains the final new additions, and FAR less bugs. We urge EVERYONE to update to this new build, as soon as possible!&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Super Mario World Remastered - Ambition, Shame and Redemption</title>
       <link>http://jhdev2006.github.io/posts/smwr-redemption/</link>
