@@ -6,8 +6,17 @@
     <description>Recent content in Posts on JoeMama</description>
     <generator>Hugo -- 0.160.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 31 Aug 2026 20:19:58 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:12:20 +0000</lastBuildDate>
     <atom:link href="http://jhdev2006.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello 2027</title>
+      <link>http://jhdev2006.github.io/posts/2027/</link>
+      <pubDate>Thu, 31 Dec 2026 23:12:20 +0000</pubDate>
+      <guid>http://jhdev2006.github.io/posts/2027/</guid>
+      <description>&lt;p&gt;Happy new year! I wanted to make a new blog post mostly to go into detail about everything thats happened since 1.1 released, and what WILL happen, this year.&lt;/p&gt;
+&lt;h1 id=&#34;post-11-release-reflection&#34;&gt;Post 1.1 Release Reflection&lt;/h1&gt;
+&lt;p&gt;Since 1.1 released back in September? August? I genuinely cant remember, my top priority with SMB1R has been PURELY on getting 1.2 ready, and in a good place. 1.1 was our first major update, and there was a lot of mistakes I made, when it came to handling both its scope, marketing, and development, that I&amp;rsquo;ve made a strong effort to improve upon, in 1.2.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Super Mario Bros. Remastered - Update 1.1 Release</title>
       <link>http://jhdev2006.github.io/posts/smb1r11/</link>
